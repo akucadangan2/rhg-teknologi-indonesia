@@ -28,8 +28,8 @@ const SECTIONS: Section[] = [
     h: '2. Data yang kami proses',
     li: [
       'Data akun: nama, alamat email, peran pengguna, dan status akun. Data ini dibuat oleh administrator organisasi Anda.',
-      'Lokasi: lokasi perangkat yang akurat (GPS) saat aplikasi sedang dipakai, untuk menampilkan posisi Anda di peta, survei lapangan, dan perekaman jejak.',
-      'Data yang Anda masukkan: data spasial (titik, garis, poligon) beserta atributnya, hasil survei, laporan lapangan, catatan, serta foto dan dokumen yang Anda unggah.',
+      'Lokasi: lokasi perangkat yang akurat (GPS) untuk menampilkan posisi Anda di peta dan survei lapangan. Saat Anda memulai perekaman jejak, lokasi tetap direkam ketika layar mati atau aplikasi berada di latar, selama perekaman berjalan dan penanda perekaman aktif tampil (notifikasi di Android, indikator lokasi di iPhone). Perekaman berhenti saat Anda menghentikannya. Selama perekaman, posisi Anda juga tampil di peta tim kepada anggota organisasi yang berwenang melihatnya.',
+      'Data yang Anda masukkan: data spasial (titik, garis, poligon) beserta atributnya, hasil survei, laporan lapangan, catatan, rekaman suara, serta foto dan dokumen yang Anda unggah.',
       'Data teknis dasar: token notifikasi perangkat dan alamat IP pada permintaan ke server, yang diperlukan agar layanan dan notifikasi berjalan.',
     ],
   },
@@ -71,16 +71,16 @@ const SECTIONS: Section[] = [
     h: '7. Hak Anda dan penghapusan data',
     p: [
       'Anda dapat meminta akses, perbaikan, atau penghapusan akun dan data pribadi Anda. Hubungi administrator organisasi Anda, atau kirim email ke ' + EMAIL + ' dengan menyebut alamat email akun dan jenis permintaan.',
-      'Data proyek yang dimiliki bersama oleh organisasi dapat memerlukan persetujuan organisasi pemilik data sebelum dihapus. Izin lokasi dapat dicabut kapan saja melalui pengaturan Android. Fitur yang memerlukan lokasi tidak akan berfungsi tanpa izin tersebut.',
+      'Data proyek yang dimiliki bersama oleh organisasi dapat memerlukan persetujuan organisasi pemilik data sebelum dihapus. Izin lokasi dapat dicabut kapan saja melalui pengaturan Android atau iPhone. Fitur yang memerlukan lokasi tidak akan berfungsi tanpa izin tersebut.',
     ],
   },
   {
     h: '8. Izin pada perangkat',
     li: [
-      'Lokasi: untuk posisi di peta, survei, dan perekaman jejak.',
+      'Lokasi: untuk posisi di peta, survei, dan perekaman jejak. Perekaman jejak yang dimulai pengguna tetap berjalan di latar dengan penanda aktif (notifikasi tetap di Android, indikator lokasi di iPhone).',
       'Internet: untuk mengakses data dan peta.',
       'Kamera, foto, dan berkas: hanya bila Anda melampirkan foto atau dokumen.',
-      'Notifikasi: untuk menampilkan pemberitahuan pekerjaan.',
+      'Mikrofon: hanya bila Anda merekam catatan suara.', 'Notifikasi: untuk menampilkan pemberitahuan pekerjaan.',
     ],
   },
   {
