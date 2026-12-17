@@ -4,7 +4,7 @@ import { services } from "@/lib/data/services";
 
 const baseUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://rhgteknologiindonesia.id";
+  "https://www.rhgteknologiindonesia.id";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [

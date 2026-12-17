@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://rhgteknologiindonesia.id";
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhgteknologiindonesia.id";
 
 export default function robots(): MetadataRoute.Robots {
   return {
